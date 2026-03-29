@@ -1,3 +1,19 @@
+# Data files (too large for git)
+data/*.csv
+data/*.pcap
+data/*.zip
+data/*.gz
+
+# Model artifacts
+results/*.pkl
+results/*.joblib
+*.pkl
+*.joblib
+
+# OS
+.DS_Store
+Thumbs.db
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
